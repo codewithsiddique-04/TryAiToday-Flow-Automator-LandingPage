@@ -74,8 +74,13 @@
   .step p{font-size:13px;color:var(--muted)}
 
   /* pricing */
-  .prices{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:720px;margin:0 auto}
-  @media(max-width:600px){.prices{grid-template-columns:1fr}}
+  .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:0 auto}
+  @media(max-width:900px){.prices{grid-template-columns:1fr;max-width:460px}}
+  .price{display:flex;flex-direction:column}
+  .price ul{flex:1}
+  .price .save{font-size:11px;font-weight:700;color:#161618;background:var(--ok);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+  .price .inlink{color:var(--silver-bright);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+  .price .fine{font-size:12px;color:var(--muted);margin-top:10px;text-align:center}
   .price{background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:28px}
   .price.feat{border-color:var(--silver);box-shadow:0 0 0 1px var(--silver) inset}
   .price h3{font-size:18px;color:var(--silver-bright)}
@@ -114,6 +119,7 @@
       <a href="#features">Features</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
+      <a href="https://codewithsiddique-04.github.io/TryAiToday-AutoCapCut-LandingPage/" target="_blank" rel="noopener">AutoCapCut</a>
       <a href="https://discord.gg/R8z9Cmq9N" target="_blank" rel="noopener" class="nav-discord" aria-label="Join our Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.369a19.8 19.8 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.445.865-.608 1.249a18.3 18.3 0 0 0-5.487 0 12.6 12.6 0 0 0-.617-1.25.077.077 0 0 0-.079-.036A19.7 19.7 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.08.08 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.8 19.8 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.06.06 0 0 0-.031-.028ZM8.02 15.331c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.955-2.42 2.157-2.42 1.211 0 2.176 1.096 2.157 2.42 0 1.333-.955 2.419-2.157 2.419Zm7.975 0c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.955-2.42 2.157-2.42 1.211 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.419-2.157 2.419Z"/></svg></a>
       <a href="#pricing" class="btn">Get Lifetime</a>
     </nav>
@@ -182,6 +188,18 @@
         </ul>
         <a href="https://chromewebstore.google.com/detail/tryaitoday-automator-bulk/bcmmekkamenpjoogmegiffgemlgikbgf" target="_blank" rel="noopener" class="btn">Get Lifetime Access</a>
       </div>
+      <div class="price">
+        <h3>Bundle <span class="save">Save $2</span></h3>
+        <div class="amt">$12 <small>one-time</small></div>
+        <ul>
+          <li>Lifetime in Flow Automator</li>
+          <li>Lifetime in <a href="https://codewithsiddique-04.github.io/TryAiToday-AutoCapCut-LandingPage/" target="_blank" rel="noopener" class="inlink">AutoCapCut</a>, the Windows app that puts your Flow pictures and videos on the CapCut timeline</li>
+          <li>One Google account unlocks both</li>
+          <li>All future updates of both apps</li>
+        </ul>
+        <button type="button" class="btn" data-store-bundle="flow-autocapcut" style="width:100%;justify-content:center">Get the bundle</button>
+        <div class="fine">Sign in with Google, then pay on Dodo Payments' secure checkout.</div>
+      </div>
     </div>
   </section>
 
@@ -192,6 +210,7 @@
       <details><summary>Do I use my own account to generate?</summary><p>Yes. Generation runs through your own Google Flow session and quota — the extension just automates the process. You'll need to be signed in to Flow.</p></details>
       <details><summary>Is it a subscription?</summary><p>No. There's a free daily allowance (30 generations per day), then a single one-time payment for lifetime access. No recurring charges.</p></details>
       <details><summary>Which browsers are supported?</summary><p>Chromium browsers — Google Chrome and Microsoft Edge.</p></details>
+      <details><summary>What is the TryAIToday Bundle?</summary><p>One $12 payment that gives Lifetime in Flow Automator and in <a href="https://codewithsiddique-04.github.io/TryAiToday-AutoCapCut-LandingPage/" target="_blank" rel="noopener" style="color:var(--silver)">AutoCapCut</a> for one Google account. Sign in with the same Google account in both apps and both are unlocked. You can also buy the bundle inside the extension, from Subscription Plans.</p></details>
       <details><summary>Can I get a refund?</summary><p>Refunds may be requested within 20 days of purchase if the extension is non-functional and core features fail entirely (with proof). They aren't granted for change of mind or third-party changes. See the full <a href="refund.html" style="color:var(--silver)">Refund Policy</a>.</p></details>
     </div>
   </section>
@@ -232,5 +251,6 @@
   <div class="wrap disc">Not affiliated with, endorsed by, or sponsored by Google. "Google Flow" is a trademark of Google LLC.</div>
 </footer>
 
+<script src="assets/tryaitoday-store.js" defer></script>
 </body>
 </html>
