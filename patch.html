@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Patched build — TryAIToday Flow Automator</title>
-<meta name="description" content="A Google Flow update made image generation fail in TryAIToday Flow Automator 1.7.2. Download the patched build (version 1.7.3) that fixes it." />
+<meta name="description" content="A Google Flow update made image generation fail in TryAIToday Flow Automator 1.7.2, and downloads fail in Chrome with several Google accounts in 1.7.3. Download the patched build (version 1.7.4) that fixes both." />
 <style>
   :root{--bg:#101012;--bg2:#17171a;--bg3:#202024;--border:#34343a;--text:#e7e8ec;--muted:#8b8b94;--silver:#e7e8ec;--silver-bright:#f6f7f9;--tint:rgba(231,232,236,0.08);--radius:12px;--warn:#d9b488;--ok:#a0c2b4}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -62,13 +62,13 @@
 
 <main class="wrap policy">
   <h1>Patched build — image generation fix</h1>
-  <p class="updated">Version 1.7.3 · latest sideload build</p>
+  <p class="updated">Version 1.7.4 · latest sideload build</p>
 
   <div class="banner">
     <div class="ic">⚠️</div>
     <div>
       <p>Google updated Flow on 14 December, and image generation stopped working in version 1.7.2.
-        <span>Flow still made each image, but it now sends the finished picture back in a new format that 1.7.2 could not read, so every image showed as failed. This build reads the new format, so images on <b>Nano Banana 3</b>, <b>Nano Banana 2.1</b> and <b>Nano Banana Lite</b> generate and download again.</span></p>
+        <span>Flow still made each image, but it now sends the finished picture back in a new format that 1.7.2 could not read, so every image showed as failed. This build reads the new format, so images on <b>Nano Banana 3</b>, <b>Nano Banana 2.1</b> and <b>Nano Banana Lite</b> generate and download again. Version 1.7.4 also fixes downloads in Chrome when you are signed in to <b>several Google accounts</b> (Flow's address has <code>/u/1/</code>, <code>/u/2/</code> …): 1.7.3 saved error files such as <code>0-12.htm</code> there.</span></p>
     </div>
   </div>
 
@@ -76,9 +76,9 @@
     <h2>Download the fix</h2>
     <p>This is the same extension with the fix applied. It keeps the <b>same extension ID</b>, so your sign-in and license carry over — nothing to re-activate.</p>
     <div class="dl">
-      <a class="btn" href="downloads/TryAIToday-Flow-Automator-v1.7.3-unpacked.zip" download>
+      <a class="btn" href="downloads/TryAIToday-Flow-Automator-v1.7.4-unpacked.zip" download>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
-        Download v1.7.3 (.zip)
+        Download v1.7.4 (.zip)
       </a>
       <div class="meta">~370 KB · Chrome / Edge · unzip before installing</div>
     </div>
@@ -91,7 +91,7 @@
       <li>Open <code>chrome://extensions</code> in your browser.</li>
       <li>Turn on <b>Developer mode</b> (top-right toggle).</li>
       <li>Click <b>Load unpacked</b> and select the unzipped <code>TryAIToday-Flow-Automator</code> folder.</li>
-      <li>Open the side panel — it now runs <b>v1.7.3</b> with image generation working. You can remove the old Web Store copy if you like; your account stays signed in.</li>
+      <li>Open the side panel — it now runs <b>v1.7.4</b> with image generation working. You can remove the old Web Store copy if you like; your account stays signed in.</li>
     </ol>
     <p class="tip" style="margin-top:14px"><b>Tip:</b> keep the unzipped folder somewhere safe — deleting it removes the extension.</p>
   </div>
